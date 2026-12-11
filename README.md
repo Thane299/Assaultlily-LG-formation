@@ -1,2 +1,4 @@
 # Assaultlily-LG-formation
-assaultily-recordが終了してしまったのに伴って レギオンフォーメーションを作成
+assaultily-recordが終了してしまったのに伴って レギオンフォーメーションを作成するに至りました。
+
+未だ試作中なのとLLM頼りのコード初心者ですので大目に見てください。
